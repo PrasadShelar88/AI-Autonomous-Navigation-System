@@ -439,9 +439,6 @@ Goal Reached     : YES
 
 ---
 
-## 📸 Project Screenshots
-
-Add your actual screenshots here after running the project.
 
 ### Simulation Environment
 
@@ -643,7 +640,7 @@ The project also provides hands-on experience with concepts used in **AI, roboti
 
 ## 👨‍💻 Author
 
-Prasad Shelar
+**Prasad Shelar**
 
 
 
